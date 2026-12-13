@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "vttpack"
+version = "1.1.0rc1"
+description = "Package local UVTT and raster maps, measure tiled print PDFs and verify map releases."
+readme = "README.md"
+requires-python = ">=3.12"
+license = "MIT"
+license-files = ["LICENSE.txt", "NOTICE.md"]
+dependencies = ["Pillow>=13,<14"]
+
+[project.scripts]
+vttpack = "vttpack.cli:main"
+
+[tool.setuptools]
+packages = ["vttpack"]
